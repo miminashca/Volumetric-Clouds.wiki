@@ -1,5 +1,7 @@
 # **Volumetric Clouds Renderer for Unity URP**
-<img width="945" height="528" alt="Снимок экрана 2025-08-12 в 19 14 18" src="https://github.com/user-attachments/assets/a6b69651-700a-4aa1-9dad-da2fce8fa77c" />
+
+<img width="945" height="528" alt="Снимок экрана 2025-08-14 в 22 59 05" src="https://github.com/user-attachments/assets/bb8f5320-a7f8-46cc-b17d-2e56f5d3a1fa" />
+<img width="945" height="528" alt="Снимок экрана 2025-08-14 в 22 58 26" src="https://github.com/user-attachments/assets/5c818b8a-eef4-4973-b38b-9b22056fff88" />
 
 This repository contains a complete, real-time volumetric cloud rendering system for Unity's Universal Render Pipeline (URP). The feature is built using a custom HLSL shader and a C# ScriptableRendererFeature, demonstrating an end-to-end workflow for advanced custom rendering.
 
