@@ -1,8 +1,7 @@
-#**Volumetric Cloud Renderer for Unity URP**
-
+# **Volumetric Cloud Renderer for Unity URP**
 This repository contains a complete, real-time volumetric cloud rendering system for Unity's Universal Render Pipeline (URP). The feature is built using a custom HLSL shader and a C# ScriptableRendererFeature, demonstrating an end-to-end workflow for advanced custom rendering.
 
-##**Key Technical Features**
+## **Key Technical Features**
 
 **Core Ray-Marching:** Renders volumetric clouds within a defined container.
 
@@ -14,13 +13,10 @@ This repository contains a complete, real-time volumetric cloud rendering system
 
 **Modern URP Integration:** Engineered specifically for Unity’s new Render Graph system, providing a robust example of how to implement custom rendering features in recent versions of the engine.
 
-##**The Core Challenge**
-
+## **The Core Challenge**
 This project was developed for Unity's modern Render Graph, which currently has limited public documentation. A significant part of the development involved debugging and architecting the C# ScriptableRendererFeature to communicate reliably with the HLSL shader. The resulting framework is a stable and insightful example of how to integrate custom full-screen effects into the latest URP architecture.
 
-
-
-### **How to Use**
+## **How to Use**
 Clone or download this repository and open the project in a compatible version of Unity (Unity 6 recommended).
 The core logic is contained within the VolumetricCloudsFeature.cs script and the VolumetricClouds.shader file.
 To add the effect to a scene, you must add the VolumetricCloudsFeature to your project's active URP Renderer asset.
